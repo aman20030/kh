@@ -1,0 +1,53 @@
+.form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #e4e8ff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+}
+
+.form-row input, 
+.form-row select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #dce1ff;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.phone-group {
+  display: flex;
+  gap: 8px;
+}
+
+.add-btn {
+  background: transparent;
+  color: #2962ff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  margin-left: 780px;
+  margin-bottom: 15px;
+}
+
+.add-btn:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
